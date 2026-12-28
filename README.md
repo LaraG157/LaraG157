@@ -3,4 +3,4 @@
 Second-year Software Engineering and Data Science student at UWA.
 
 - Currently learning: C, Python, Java
-- Next up: my first summer project
+- Excited to learn more about github and grow my page!!
